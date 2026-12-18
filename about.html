@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About | Eniair Works</title>
+<meta name="description" content="Eniair Works について。">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="header-inner"></div></header>
+<main>
+  <h1>About</h1>
+  <p class="tagline">Eniair Works について。</p>
+  <div id="about"></div>
+</main>
+<footer><div class="footer-inner"></div></footer>
+<script src="data.js"></script>
+<script src="render.js"></script>
+<script>
+  renderHeader("about.html");
+  renderFooter();
+  const about = document.getElementById("about");
+  for (const text of SITE.about) about.appendChild(el("p", "", text));
+</script>
+</body>
+</html>

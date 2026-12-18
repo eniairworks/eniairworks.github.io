@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>プロジェクト | Eniair Works</title>
+<meta name="description" content="Eniair Works のプロジェクト一覧。">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="header-inner"></div></header>
+<main>
+  <h1>プロジェクト</h1>
+  <p class="tagline">ブランドごとの一覧です。</p>
+  <div id="brands"></div>
+</main>
+<footer><div class="footer-inner"></div></footer>
+<script src="data.js"></script>
+<script src="render.js"></script>
+<script>
+  renderHeader("projects.html");
+  renderFooter();
+  renderBrands(document.getElementById("brands"));
+</script>
+</body>
+</html>

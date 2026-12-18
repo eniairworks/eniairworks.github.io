@@ -1,0 +1,104 @@
+/* Eniair Works サイト共通スタイル
+   白基調・低彩度・平たい見た目。色を変えたいときは下の変数だけ直せばOKです。 */
+:root {
+  --bg: #ffffff;
+  --text: #2b2f33;
+  --muted: #7a828a;
+  --line: #e3e7ea;
+  --accent: #5b7a99; /* 低彩度の青灰色 */
+  --max-width: 880px;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", "Noto Sans JP", sans-serif;
+  line-height: 1.9;
+  font-size: 16px;
+}
+
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* ヘッダー */
+header {
+  border-bottom: 1px solid var(--line);
+}
+.header-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 20px 24px;
+  display: flex;
+  align-items: baseline;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+.site-name {
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--text);
+}
+nav { display: flex; gap: 24px; font-size: 14px; }
+nav a { color: var(--muted); }
+nav a.current { color: var(--text); font-weight: 600; }
+
+/* 本文 */
+main {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 64px 24px 96px;
+}
+h1 {
+  font-size: 40px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  margin: 0 0 8px;
+}
+.tagline {
+  color: var(--muted);
+  font-size: 18px;
+  margin: 0 0 48px;
+}
+h2 {
+  font-size: 22px;
+  font-weight: 600;
+  margin: 64px 0 8px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--line);
+}
+h3 {
+  font-size: 17px;
+  font-weight: 600;
+  margin: 40px 0 4px;
+}
+p { margin: 12px 0; }
+.muted { color: var(--muted); }
+
+/* プロジェクト一覧 */
+.project-list { list-style: none; margin: 16px 0 0; padding: 0; }
+.project-list li {
+  padding: 16px 0;
+  border-bottom: 1px solid var(--line);
+}
+.project-name { font-weight: 600; }
+.project-desc { color: var(--muted); font-size: 15px; margin-top: 2px; }
+.empty { color: var(--muted); font-size: 15px; padding: 16px 0; }
+
+/* ブランド構成の入れ子 */
+.brand-child { margin-left: 24px; }
+
+/* フッター */
+footer {
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 13px;
+}
+.footer-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 24px;
+}
