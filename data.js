@@ -1,85 +1,85 @@
-// ============================================================
-// Eniair Works サイトの内容データ
-// サイトの中身を変えたいときは、基本このファイルだけ編集すればOKです。
-// HTMLやCSSを触らなくても、項目の追加・編集・削除ができます。
-// 詳しい編集方法は README.md を見てください。
-// ============================================================
-
+// Eniair Works サイトの内容データ。編集方法は README.md を見てください。
 const SITE = {
-  // サイト名とキャッチコピー
   name: "Eniair Works",
   tagline: "美しいのに軽い",
   intro: [
-    "Eniair Works は、OS・アプリ・MOD・動画制作など、作るもの全般の看板名です。",
-    "名前の由来は ENIAC + air。軽いこと、空のように澄んでいることを大切にしています。",
+    "中心はEniairOS。ブラウザで起動できるEniair WebUEFIのほか、言語・小さな日本語モデル・車のMODを作っています。",
   ],
-
-  // ブランド構成
-  // projects は各ブランドに属するプロジェクトの一覧です。
-  // 項目を増やしたいときは { name: "...", description: "...", link: "..." } を1行足してください。
-  // link は省略できます（省略するとリンクなしで表示されます）。
+  // 最近の更新（最大4件、新しい順）
+  updates: [
+    { date: "2026-12-19", text: "EniairOS dev47（amd64・arm64）" },
+    { date: "2026-12-19", text: "FINIS実機走行" },
+    { date: "2026-12-18", text: "EniairC v0.3.6" },
+    { date: "2026-12-17", text: "Eniair WebUEFI v0.1と32ビット版EniairOSを公開" },
+  ],
+  links: [
+    { label: "サイトのソース (GitHub)", href: "https://github.com/eniairworks/eniairworks.github.io" },
+    { label: "Eniair WebUEFI", href: "https://eniairworks.github.io/eniair-webuefi/" },
+  ],
+  // link / status / meta / featured は省略可。featuredは先に見つかった3件だけトップに出ます。
   brands: [
     {
       name: "Eniair",
-      description: "軽さが憲法の無印Eniair。低スペックでも美しく、ストレスなく動くことを目指します。",
+      description: "軽さが憲法の無印Eniair。",
       projects: [
         {
           name: "EniairOS",
-          description: "Debianを土台にした自作OS。「美しいのに軽い」が思想で、白と透明感のある自作シェルを持ちます。32ビット版・Web版もあります。",
-          link: "",
+          description: "Debianを土台にした自作OS。シェルも自作し、白と透明感のある見た目にしています。裏で勝手に重い処理はせず、AIは入れない方針です。ブラウザ版はEniair WebUEFIから起動できます。",
+          status: "開発中",
+          meta: "amd64・arm64 / シェル約33MB",
+          featured: true,
         },
         {
           name: "EniairC",
-          description: "EniairOSの自作部分を書くための自作プログラミング言語。規則は少なく、例外なし。Cへ変換して実行します。",
-          link: "",
+          description: "EniairOSの自作部分を書くための言語。Cへ変換して実行し、シェルのmain.cを少しずつ移しています。",
+          status: "開発中",
+          meta: "main.c移行約5.7%（2026-12-19時点） / 公開ページなし",
         },
         {
           name: "llm-jp-mini",
-          description: "軽量な日本語LLM。自然な話し言葉を中心に学習する、小さくて効率のよい言語モデルを目指しています。",
-          link: "",
+          description: "話し言葉中心の小さな日本語LLM。1エポック学習したプロトタイプがあります。",
+          status: "保留中",
+          meta: "2026-12-13 1エポック完走 / 公開ページなし",
         },
         {
           name: "Eniair WebUEFI",
-          description: "ISOやディスクイメージを投げたら、ブラウザの中で起動できるシステム。EniairOS 32ビット版もブラウザで起動できます。",
+          description: "32ビットのISOやディスクイメージをブラウザで起動できます。EniairOSの32ビット版もここから。amd64のイメージは起動しません。",
           link: "https://eniairworks.github.io/eniair-webuefi/",
+          status: "公開中",
+          featured: true,
         },
       ],
     },
     {
       name: "Eniair Forge",
-      description: "重くていいから妥協しない、もう一つのEniair。",
-      projects: [
-        // まだ空です。プロジェクトができたらここに追加してください。
-      ],
-      emptyMessage: "まだ何もありません。これからです。",
+      projects: [],
+      emptyMessage: "まだ空です。重くていいから妥協しない側の置き場です。",
     },
     {
       name: "SONIC AIRLINES",
-      description: "空と飛行機まわりの活動の看板。",
+      description: "車部門SONIC DYNAMICSの親。",
       projects: [],
       children: [
         {
           name: "SONIC DYNAMICS",
-          description: "SONIC AIRLINES の下にある、車まわりの部門。",
+          description: "車まわりを扱う部門です。",
           projects: [
             {
               name: "FINIS",
-              description: "SONIC DYNAMICS の電気自動車。Assetto Corsa のMODとして開発中です。",
-              link: "",
+              description: "Assetto Corsa向けの電気自動車MOD。実機で走行まで到達しましたが、開始時に滑らかにずり落ちる問題が残っています。",
+              status: "開発中",
+              meta: "公開ページなし",
+              featured: true,
             },
           ],
         },
       ],
     },
   ],
-
-  // Aboutページの本文（段落ごとに1要素）
   about: [
-    "Eniair Works は、個人の制作活動の看板です。",
-    "中心にあるのは EniairOS と、そのまわりで育っている言語・モデル・ツールたち。どれも「軽いこと」を出発点にしています。",
-    "このサイトはまだひな形です。内容はこれから少しずつ増えていきます。",
+    "名前はENIACとairを合わせたもので、軽さと空を指します。OSと言語、モデル、車のMODまで、作るものは少しずつ広がっています。",
+    "名前を分けているのは、作るものごとに守る条件が違うからです。無印Eniairは軽さを優先し、Eniair Forgeは重くなっても妥協しません。SONIC AIRLINESは空と車の活動を分けるための名前です。",
+    "このサイトは素のHTML/CSS/JSで、ビルドも外部ライブラリもありません。文章と一覧はdata.jsに集めてあります。1ページ16KB以下で、画像もWebフォントも読み込んでいません。",
   ],
-
-  // フッター
   footer: "© Eniair Works",
 };

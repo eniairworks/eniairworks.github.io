@@ -4,24 +4,27 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>About | Eniair Works</title>
-<meta name="description" content="Eniair Works について。">
+<meta name="description" content="Eniair Worksについて。名前の由来と、このサイトの作り。">
+<meta property="og:title" content="About | Eniair Works">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header><div class="header-inner"></div></header>
+<header><div class="header-inner"><a class="site-name" href="index.html">Eniair Works</a><nav><a href="index.html">トップ</a><a href="projects.html">プロジェクト</a><a href="about.html" class="current" aria-current="page">About</a></nav></div></header>
 <main>
   <h1>About</h1>
-  <p class="tagline">Eniair Works について。</p>
+  <noscript><p>本文の表示にはJavaScriptを使っています。</p></noscript>
   <div id="about"></div>
 </main>
-<footer><div class="footer-inner"></div></footer>
+<footer><div class="footer-inner"><span>© Eniair Works</span><nav class="footer-links"><a href="https://github.com/eniairworks/eniairworks.github.io">サイトのソース (GitHub) ↗</a><a href="https://eniairworks.github.io/eniair-webuefi/">Eniair WebUEFI ↗</a></nav></div></footer>
 <script src="data.js"></script>
 <script src="render.js"></script>
 <script>
   renderHeader("about.html");
   renderFooter();
   const about = document.getElementById("about");
-  for (const text of SITE.about) about.appendChild(el("p", "", text));
+  for (const text of (SITE.about || [])) about.appendChild(el("p", "", text));
 </script>
 </body>
 </html>

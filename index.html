@@ -3,19 +3,25 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Eniair Works</title>
-<meta name="description" content="Eniair Works 公式サイト。美しいのに軽い。">
+<title>Eniair Works — 美しいのに軽い</title>
+<meta name="description" content="EniairOSやEniair WebUEFI、FINISなど、作っているものを紹介しています。">
+<meta property="og:title" content="Eniair Works — 美しいのに軽い">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header><div class="header-inner"></div></header>
+<header><div class="header-inner"><a class="site-name" href="index.html">Eniair Works</a><nav><a href="index.html" class="current" aria-current="page">トップ</a><a href="projects.html">プロジェクト</a><a href="about.html">About</a></nav></div></header>
 <main>
-  <h1 id="site-title"></h1>
-  <p class="tagline" id="site-tagline"></p>
+  <h1 id="site-title">Eniair Works</h1>
+  <p class="tagline" id="site-tagline">美しいのに軽い</p>
   <div id="intro"></div>
-  <div id="brands"></div>
+  <noscript><p>一覧は<a href="projects.html">プロジェクト</a>ページへ。</p></noscript>
+  <div id="featured"></div>
+  <div id="updates"></div>
+  <p><a href="projects.html">プロジェクトの一覧を見る</a></p>
 </main>
-<footer><div class="footer-inner"></div></footer>
+<footer><div class="footer-inner"><span>© Eniair Works</span><nav class="footer-links"><a href="https://github.com/eniairworks/eniairworks.github.io">サイトのソース (GitHub) ↗</a><a href="https://eniairworks.github.io/eniair-webuefi/">Eniair WebUEFI ↗</a></nav></div></footer>
 <script src="data.js"></script>
 <script src="render.js"></script>
 <script>
@@ -24,8 +30,9 @@
   document.getElementById("site-title").textContent = SITE.name;
   document.getElementById("site-tagline").textContent = SITE.tagline;
   const intro = document.getElementById("intro");
-  for (const text of SITE.intro) intro.appendChild(el("p", "", text));
-  renderBrands(document.getElementById("brands"));
+  for (const text of (SITE.intro || [])) intro.appendChild(el("p", "", text));
+  if (typeof renderFeatured === "function") renderFeatured(document.getElementById("featured"));
+  if (typeof renderUpdates === "function") renderUpdates(document.getElementById("updates"));
 </script>
 </body>
 </html>
