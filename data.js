@@ -7,10 +7,10 @@ const SITE = {
   ],
   // 最近の更新（最大4件、新しい順）
   updates: [
+    { date: "2026-12-22", text: "EniairOS dev50（amd64・arm64）" },
     { date: "2026-12-21", text: "EniairCのmain.c移行が約11.1%に（1,284/11,558行）" },
     { date: "2026-12-21", text: "EniairOS dev49（amd64・arm64）" },
     { date: "2026-12-20", text: "EniairOS dev48（amd64・arm64）" },
-    { date: "2026-12-19", text: "FINIS実機走行" },
   ],
   links: [
     { label: "サイトのソース (GitHub)", href: "https://github.com/eniairworks/eniairworks.github.io" },
