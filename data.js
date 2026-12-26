@@ -7,10 +7,10 @@ const SITE = {
   ],
   // 最近の更新（最大4件、新しい順）
   updates: [
+    { date: "2026-12-27", text: "EniairOS dev55（amd64・arm64）" },
+    { date: "2026-12-27", text: "EniairCのmain.c移行が約57.1%に（6,599/11,558行）" },
     { date: "2026-12-26", text: "EniairOS dev54（amd64・arm64）" },
     { date: "2026-12-26", text: "EniairCのmain.c移行が約36.6%に（4,224/11,558行）" },
-    { date: "2026-12-25", text: "EniairOS dev53（amd64・arm64）" },
-    { date: "2026-12-25", text: "EniairCのmain.c移行が約35.7%に（4,121/11,558行）" },
   ],
   links: [
     { label: "サイトのソース (GitHub)", href: "https://github.com/eniairworks/eniairworks.github.io" },
@@ -33,7 +33,7 @@ const SITE = {
           name: "EniairC",
           description: "EniairOSの自作部分を書くための言語。Cへ変換して実行し、シェルのmain.cを少しずつ移しています。",
           status: "開発中",
-          meta: "main.c移行約36.6%（2026-12-26時点） / 公開ページなし",
+          meta: "main.c移行約57.1%（2026-12-27時点） / 公開ページなし",
         },
         {
           name: "llm-jp-mini",
