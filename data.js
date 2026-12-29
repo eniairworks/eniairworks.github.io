@@ -3,7 +3,7 @@ const SITE = {
   name: "Eniair Works",
   tagline: "美しいのに軽い",
   intro: [
-    "中心はEniairOS。その自作部分を書く言語EniairCと、小さな日本語モデルllm-jp-miniを作っています。",
+    "中心はEniairOS。その自作部分を書く言語EniairCと、小さな日本語モデルEniairLMを作っています。",
   ],
   // 最近の更新（最大4件、新しい順）
   updates: [
@@ -36,7 +36,7 @@ const SITE = {
           featured: true,
         },
         {
-          name: "llm-jp-mini",
+          name: "EniairLM",
           description: "話し言葉中心の小さな日本語LLM。1エポック学習したプロトタイプがあります。",
           status: "保留中",
           meta: "2026-12-13 1エポック完走 / 公開ページなし",
@@ -46,7 +46,7 @@ const SITE = {
     },
   ],
   about: [
-    "名前はENIACとairを合わせたもので、軽さと空を指します。掲載しているのはEniairOS、EniairC、llm-jp-miniの3件です。",
+    "名前はENIACとairを合わせたもので、軽さと空を指します。掲載しているのはEniairOS、EniairC、EniairLMの3件です。",
     "無印Eniairは軽さを優先します。裏で勝手に重い処理はしません。",
     "このサイトは素のHTML/CSS/JSで、ビルドも外部ライブラリもありません。文章と一覧はdata.jsに集めてあります。1ページ16KB以下で、画像もWebフォントも読み込んでいません。",
   ],
