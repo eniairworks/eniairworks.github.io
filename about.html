@@ -7,6 +7,8 @@
 <meta name="description" content="Eniair Worksについて。名前の由来と、このサイトの作り。">
 <meta property="og:title" content="About | Eniair Works">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://eniairworks.github.io/about.html">
+<link rel="canonical" href="https://eniairworks.github.io/about.html">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -14,8 +16,7 @@
 <header><div class="header-inner"><a class="site-name" href="index.html">Eniair Works</a><nav><a href="index.html">トップ</a><a href="projects.html">プロジェクト</a><a href="about.html" class="current" aria-current="page">About</a></nav></div></header>
 <main>
   <h1>About</h1>
-  <noscript><p>本文の表示にはJavaScriptを使っています。</p></noscript>
-  <div id="about"></div>
+  <div id="about"><p>名前はENIACとairを合わせたもので、軽さと空を指します。OSと言語、モデル、車のMODまで、作るものは少しずつ広がっています。</p></div>
 </main>
 <footer><div class="footer-inner"><span>© Eniair Works</span><nav class="footer-links"><a href="https://github.com/eniairworks/eniairworks.github.io">サイトのソース (GitHub) ↗</a><a href="https://eniairworks.github.io/eniair-webuefi/">Eniair WebUEFI ↗</a></nav></div></footer>
 <script src="data.js"></script>
@@ -23,7 +24,7 @@
 <script>
   renderHeader("about.html");
   renderFooter();
-  const about = document.getElementById("about");
+  const about = document.getElementById("about"); about.textContent = "";
   for (const text of (SITE.about || [])) about.appendChild(el("p", "", text));
 </script>
 </body>

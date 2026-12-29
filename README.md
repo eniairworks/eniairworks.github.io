@@ -78,3 +78,9 @@ GitHubのリポジトリ `eniairworks/eniairworks.github.io` の `main` ブラ�
 ## ローカルで確認する方法
 
 `index.html` をブラウザで開くだけで表示できます。
+
+## 検索エンジン向け（2026-12-29追加）
+
+- `robots.txt` と `sitemap.xml` を置いています。ページを増やしたら sitemap.xml にも1行足してください。
+- 各HTMLの `<head>` に canonical / OGP、トップには構造化データ（JSON-LD）があります。
+- JavaScript無効時・検索エンジン向けに、紹介文とプロジェクト名をHTML側にも静的に置いてあります（JS有効時はdata.jsの内容で置き換わります）。プロジェクト名を変えたらHTML側の静的複写も合わせてください。
