@@ -1,4 +1,4 @@
-// Eniair Works サイトの内容データ。編集方法は README.md を見てください。
+// Eniair Works サイトの内容データ。
 const SITE = {
   name: "Eniair Works",
   tagline: "美しいのに軽い",
