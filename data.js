@@ -7,10 +7,10 @@ const SITE = {
   ],
   // 最近の更新（最大4件、新しい順）
   updates: [
+    { date: "2026-12-31", text: "EniairOS dev59（amd64・arm64）。デスクトップ右クリックを塊分けし、使えない項目は淡色表示にした" },
+    { date: "2026-12-31", text: "EniairC nightly20261231。境界の手書きCを143行削減" },
     { date: "2026-12-30", text: "EniairOS dev58（amd64・arm64）。Dockとデスクトップアイコンの右クリックから追加・取り外しできるようにした" },
     { date: "2026-12-30", text: "EniairC nightly20261230。境界の手書きCを166行削減" },
-    { date: "2026-12-29", text: "EniairOS dev57（amd64・arm64）。検索行の右クリックからデスクトップに追加できるようにした" },
-    { date: "2026-12-29", text: "EniairC nightly20261229。境界の手書きCを190行削減" },
   ],
   links: [
     { label: "サイトのソース (GitHub)", href: "https://github.com/eniairworks/eniairworks.github.io" },
@@ -32,7 +32,7 @@ const SITE = {
           name: "EniairC",
           description: "EniairOSの自作部分を書くための言語。Cへ変換して実行し、シェルのmain.cを少しずつ移しています。",
           status: "開発中",
-          meta: "main.c全関数・宣言類を移行済み、境界の手書きC残り7,515行（2026-12-30時点） / 公開ページなし",
+          meta: "main.c全関数・宣言類を移行済み、境界の手書きC残り7,372行（2026-12-31時点） / 公開ページなし",
           featured: true,
         },
         {
