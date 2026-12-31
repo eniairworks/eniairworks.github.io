@@ -7,10 +7,10 @@ const SITE = {
   ],
   // 最近の更新（最大4件、新しい順）
   updates: [
+    { date: "2026-12-31", text: "EniairOS dev61（amd64・arm64）。ロック画面の入力とドロップダウン表示、VT切替を直し、ライブ環境では自動ロックしないようにした" },
     { date: "2026-12-31", text: "EniairOS dev60（amd64・arm64）。実機報告を受けてWi-Fiファームウェア、タッチパッド、設定画面、Firefox、フルスクリーンを直した" },
     { date: "2026-12-31", text: "EniairOS dev59（amd64・arm64）。デスクトップ右クリックを塊分けし、使えない項目は淡色表示にした" },
     { date: "2026-12-31", text: "EniairC nightly20261231。境界の手書きCを143行削減" },
-    { date: "2026-12-30", text: "EniairOS dev58（amd64・arm64）。Dockとデスクトップアイコンの右クリックから追加・取り外しできるようにした" },
   ],
   links: [
     { label: "サイトのソース (GitHub)", href: "https://github.com/eniairworks/eniairworks.github.io" },
