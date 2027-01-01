@@ -7,10 +7,10 @@ const SITE = {
   ],
   // 最近の更新（最大4件、新しい順）
   updates: [
+    { date: "2027-01-02", text: "EniairOS dev63（amd64・arm64）。Alt+Tabでウィンドウ一覧を表示し、最小化中のウィンドウも選べるようにした。Alt+`では同じアプリだけを回れる" },
+    { date: "2027-01-02", text: "EniairC nightly20270102。境界の手書きCを379行削減し、残りは6,747行" },
     { date: "2027-01-01", text: "EniairOS dev62（amd64・arm64）。デスクトップ右クリックからアプリを選んでデスクトップに追加できるようにした" },
     { date: "2027-01-01", text: "EniairC nightly20270101。境界の手書きCを246行削減し、残りは7,126行" },
-    { date: "2026-12-31", text: "EniairOS dev61（amd64・arm64）。ロック画面の入力とドロップダウン表示、VT切替を直し、ライブ環境では自動ロックしないようにした" },
-    { date: "2026-12-31", text: "EniairOS dev60（amd64・arm64）。実機報告を受けてWi-Fiファームウェア、タッチパッド、設定画面、Firefox、フルスクリーンを直した" },
   ],
   links: [
     { label: "サイトのソース (GitHub)", href: "https://github.com/eniairworks/eniairworks.github.io" },
@@ -32,7 +32,7 @@ const SITE = {
           name: "EniairC",
           description: "EniairOSの自作部分を書くための言語。Cへ変換して実行し、シェルのmain.cを少しずつ移しています。",
           status: "開発中",
-          meta: "main.c全関数・宣言類を移行済み、境界の手書きC残り7,126行（2027-01-01時点） / 公開ページなし",
+          meta: "main.c全関数・宣言類を移行済み、境界の手書きC残り6,747行（2027-01-02時点） / 公開ページなし",
           featured: true,
         },
         {
