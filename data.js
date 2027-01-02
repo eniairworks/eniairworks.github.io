@@ -7,10 +7,10 @@ const SITE = {
   ],
   // 最近の更新（最大4件、新しい順）
   updates: [
+    { date: "2027-01-03", text: "EniairOS dev64（amd64・arm64）。起動ロゴを黒背景の白ロゴにし、ロゴの下に細い進捗バーを出した。既存環境にも更新で届く" },
+    { date: "2027-01-03", text: "EniairC nightly20270103。境界の手書きCを226行削減し、残りは6,521行" },
     { date: "2027-01-02", text: "EniairOS dev63（amd64・arm64）。Alt+Tabでウィンドウ一覧を表示し、最小化中のウィンドウも選べるようにした。Alt+`では同じアプリだけを回れる" },
     { date: "2027-01-02", text: "EniairC nightly20270102。境界の手書きCを379行削減し、残りは6,747行" },
-    { date: "2027-01-01", text: "EniairOS dev62（amd64・arm64）。デスクトップ右クリックからアプリを選んでデスクトップに追加できるようにした" },
-    { date: "2027-01-01", text: "EniairC nightly20270101。境界の手書きCを246行削減し、残りは7,126行" },
   ],
   links: [
     { label: "サイトのソース (GitHub)", href: "https://github.com/eniairworks/eniairworks.github.io" },
@@ -32,7 +32,7 @@ const SITE = {
           name: "EniairC",
           description: "EniairOSの自作部分を書くための言語。Cへ変換して実行し、シェルのmain.cを少しずつ移しています。",
           status: "開発中",
-          meta: "main.c全関数・宣言類を移行済み、境界の手書きC残り6,747行（2027-01-02時点） / 公開ページなし",
+          meta: "main.c全関数・宣言類を移行済み、境界の手書きC残り6,521行（2027-01-03時点） / 公開ページなし",
           featured: true,
         },
         {
